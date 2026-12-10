@@ -2,7 +2,7 @@
 # Applied Statistics: Analysis of Petal Measurements in Fisher's Iris Dataset
 
 
-## Executive summary
+## Executive Summary
 This repository contains my project submission for the Applied Statistics module.<br><br>
 The project analyses whether statistically significant differences exist between the petal lengths and petal widths of the three Iris species (setosa, versicolor, and virginica) in Fisher's famous Iris dataset (1936). All necessary code and data are included to ensure the analysis is fully reproducible upon cloning<br>
 <br>
@@ -31,7 +31,7 @@ Google Colab
 - You can view and run the notebook in [Google Colab](https://colab.research.google.com/) by uploading [problems.ipynb].
 
 
-## Running the Notebook locally
+## Running the Notebook Locally
 In order to run `problems.ipynb` on your local machine, you can follow these steps:
 
 ### Prerequisites
