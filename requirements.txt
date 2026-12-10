@@ -1,0 +1,24 @@
+
+# Interactive Python shell.
+ipython
+# Jupyter notebook/lab support.
+ipykernel
+# Jupyter lab.
+jupyterlab
+# Jupyter notebook.
+notebook
+# Numerical arrays.
+numpy
+# Data Frames.
+pandas
+# Scientific computing.
+scipy
+# Statistical modeling.
+statsmodels
+# Plotting.
+matplotlib
+# Statistical data visualization.
+seaborn
+# Machine learning.
+scikit-learn
+
