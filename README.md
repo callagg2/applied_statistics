@@ -4,7 +4,7 @@
 
 ## Executive Summary
 This repository contains my project submission for the Applied Statistics module.<br><br>
-The project analyses whether statistically significant differences exist between the petal lengths and petal widths of the three Iris species (setosa, versicolor, and virginica) in Fisher's famous Iris dataset (1936). All necessary code and data are included to ensure the analysis is fully reproducible upon cloning<br>
+The project analyses whether statistically significant differences exist between the petal lengths and petal widths of the three Iris species (setosa, versicolor, and virginica) in Fisher's famous Iris dataset (1936).<br>
 <br>
 The project is implemented within a single Jupyter notebook and is structured around four distinct problems:<br>
 
@@ -32,7 +32,7 @@ Google Colab
 
 
 ## Running the Notebook Locally
-In order to run `problems.ipynb` on your local machine, you can follow these steps:
+All necessary code and data are included to ensure the analysis is fully reproducible upon cloning. In order to run `problems.ipynb` on your local machine, you can follow these steps:
 
 ### Prerequisites
 Ensure you have **Python 3.13+** installed. If you do not have Python installed, the easiest methods are:
@@ -86,14 +86,13 @@ The notebook relies on the following Python libraries, listed in `requirements.t
 
 ## Repository Structure
 .
-├── .gitignore         # tells Github what I don't want uploaded 
-├── AGENTS.md          #  plain Markdown file placed in a code repository to give AI coding agents project-specific rules, commands, and context
-├── README.md          # Just explains what this repository contains
-├── problems.ipynb     # Statistical analysis notebook (Jupyter)
+├── .gitignore         # tells Github what I don't want uploaded<br> 
+├── AGENTS.md          #  plain Markdown file placed in a code repository to give AI coding agents project-specific rules, commands, and context<br>
+├── README.md          # Just explains what this repository contains<br>
+├── problems.ipynb     # Statistical analysis notebook (Jupyter)<br>
 └── requirements.txt   # Python dependencies
 
 ## Results Summary
-Key Finding<br>
 My analysis found<br> 
 
 *   **Normality:** The distribution of petal length for the full dataset appears bimodal (setosa differing greatly to the other two iris types), violating the normality assumption. However, within individual species, distributions appear approximately normal.
@@ -101,10 +100,6 @@ My analysis found<br>
 *   **Hypothesis Testing:** t-tests and ANOVA results indicate highly significant differences in petal dimensions across all species pairs ($p < 0.001$ - inferring the observed differences between species were unlikely to have occurred by chance), confirming that petal morphology is a strong discriminator between iris species.
 
 These findings support Fisher's original observation that petal measurements provide strong discriminatory power between iris species.   
-
-## About the Notebook
-
-This notebopk looks at ...
 
 ## About the Author
 
