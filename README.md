@@ -85,7 +85,7 @@ The notebook relies on the following Python libraries, listed in `requirements.t
 
 
 ## Repository Structure
-.
+.<br>
 ├── .gitignore         # tells Github what I don't want uploaded<br> 
 ├── AGENTS.md          #  plain Markdown file placed in a code repository to give AI coding agents project-specific rules, commands, and context<br>
 ├── README.md          # Just explains what this repository contains<br>
